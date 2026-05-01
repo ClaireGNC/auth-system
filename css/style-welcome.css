@@ -1,0 +1,34 @@
+@import url('style-base.css');
+
+.welcome-box {
+    text-align: center;
+}
+
+.welcome-box h1 {
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+.welcome-box p {
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+
+.btn-logout {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 0.75rem;
+    background: #ef4444; /* Red for logout */
+    color: white;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-logout:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+}

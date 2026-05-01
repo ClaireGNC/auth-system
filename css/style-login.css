@@ -1,0 +1,16 @@
+@import url('style-base.css');
+
+/* Alert banner for login errors */
+.error-banner {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 0.75rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    border: 1px solid #fecaca;
+}
+
+.error-banner ul {
+    list-style-position: inside;
+}
